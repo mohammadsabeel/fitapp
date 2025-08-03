@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "13577173467",
+    "project_id": "homefit-app-95164",
+    "storage_bucket": "homefit-app-95164.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:13577173467:android:6adb29855a4979f72c4ffe",
+        "android_client_info": {
+          "package_name": "com.homefit.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "13577173467-17ja6c9elrs5beat1ep5830vbasj20j1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvzXdWtpX2xvXacNbMVEhUUn6upCDE1KI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "13577173467-17ja6c9elrs5beat1ep5830vbasj20j1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
